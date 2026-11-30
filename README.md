@@ -80,6 +80,11 @@ I learn by building projects, testing ideas, and contributing to open source.
 
 <tr>
 <td><sub>OPEN</sub></td>
+<td style="white-space: nowrap;"><nobr><a href="https://github.com/agentscope-ai/QwenPaw/pull/8988"><b>QwenPaw #8988</b></a></nobr></td>
+<td>Sets the Docker allocator arena default before initialization, preserves user overrides, and adds subprocess regression coverage and deployment guidance.</td>
+</tr>
+<tr>
+<td><sub>OPEN</sub></td>
 <td style="white-space: nowrap;">
 <nobr><a href="https://github.com/Tencent/WeKnora/pull/6097"><b>WeKnora #6097</b></a></nobr></td>
 <td>Adds refreshed STS AssumeRole credentials for deployment-managed OSS, with shared refresh caching, workspace identity isolation, and token-aware request signing.</td>
